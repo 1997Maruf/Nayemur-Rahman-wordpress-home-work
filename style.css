@@ -1,0 +1,17 @@
+/*
+Theme Name: My Blog
+Theme URI: https://example.com/my-blog
+Description: A custom blog theme for WordPress.
+Author: Maruf Hasan
+Author URI: https://wp-kama.com
+Version: 1.0.0
+Text Domain: myblog
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Tags: blog, education, responsive, custom-colors
+*/
+
+/* =Theme customization starts here
+-------------------------------------------------------------- */
+
+@import url('./src/output.css');
